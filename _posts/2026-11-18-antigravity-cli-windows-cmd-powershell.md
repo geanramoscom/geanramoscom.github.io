@@ -2,7 +2,7 @@
 layout: post
 title: "Antigravity CLI no Windows: primeiros passos com agy no PowerShell e no CMD"
 description: "Veja como instalar, atualizar e usar o Antigravity CLI (agy) no Windows, com comandos para PowerShell, CMD, modo auto e permissões para trabalhar com menos interrupções."
-date: 2026-12-02 15:25:14 -03:00
+date: 2026-12-02 15:48:37 -03:00
 tags: [inteligência artificial, antigravity, linha de comando, windows, programação]
 ---
 
@@ -196,6 +196,42 @@ agy --dangerously-skip-permissions
 ```
 
 O nome já vem com uma plaquinha de “não faça isso no escuro”. Essa opção aprova praticamente todas as solicitações de ferramentas sem prompt e deve ser reservada para um ambiente descartável, uma máquina de teste ou uma pasta sem dados importantes. Em um projeto real, `auto` mais regras específicas costuma ser uma escolha menos arriscada.
+
+### Posso combinar as duas flags?
+
+Sim, as flags são compatíveis:
+
+```powershell
+agy --dangerously-skip-permissions --mode auto
+```
+
+Mas o “sem problemas” precisa de uma correção importante. O comando pode funcionar, porém `--dangerously-skip-permissions` muda o nível de segurança da sessão. Na prática, ele força a aprovação automática das solicitações de ferramentas, enquanto `--mode auto` define o modo de execução. Como a opção perigosa tem prioridade sobre as proteções normais, o resultado é uma sessão muito mais autônoma e muito menos propensa a pedir confirmação.
+
+O `--mode auto` não transforma o comando em seguro. Ele continua útil para indicar explicitamente o modo da sessão, mas não é uma camada extra de proteção quando combinado com `--dangerously-skip-permissions`. Se o seu `settings.json` já contém `agentMode: "auto"` e `toolPermission: "always-proceed"`, digitar apenas `agy` pode produzir um comportamento parecido, dependendo da versão e das regras configuradas. As flags na linha de comando servem como uma escolha explícita para aquela sessão.
+
+Use essa combinação somente em uma pasta de teste, com backup atualizado e sem arquivos sensíveis. Evite executá-la na raiz do disco, dentro de `C:\Windows`, em repositórios com credenciais ou em um ambiente que contenha comandos destrutivos. O agente pode fazer exatamente o que você pediu, inclusive interpretar um pedido ruim com uma confiança impressionante.
+
+### Um atalho no PowerShell
+
+Se você aceita esse risco em um ambiente controlado e quer digitar menos, pode criar uma função no perfil do PowerShell. Abra o arquivo com:
+
+```powershell
+notepad $PROFILE
+```
+
+Adicione:
+
+```powershell
+function agyauto { agy --dangerously-skip-permissions --mode auto @args }
+```
+
+Depois de salvar e abrir um novo PowerShell, o comando abaixo inicia a sessão com as duas flags:
+
+```powershell
+agyauto
+```
+
+O atalho economiza digitação, mas também esconde um comando de alto risco atrás de um nome curto. Se outras pessoas usam o computador ou se você alterna entre projetos sensíveis e descartáveis, prefira continuar digitando as flags conscientemente.
 
 ## 8. Sobre o `settings.json` no Windows
 
