@@ -1,16 +1,16 @@
 ---
 layout: post
 title: "Antigravity CLI no Windows: primeiros passos com agy no PowerShell e no CMD"
-description: "Veja como instalar, atualizar e começar a usar o Antigravity CLI (agy) no Windows, com comandos para PowerShell, Prompt de Comando e dicas para resolver problemas de PATH."
-date: 2026-11-18 22:59:31 -03:00
+description: "Veja como instalar, atualizar e usar o Antigravity CLI (agy) no Windows, com comandos para PowerShell, CMD, modo auto e permissões para trabalhar com menos interrupções."
+date: 2026-12-02 15:25:14 -03:00
 tags: [inteligência artificial, antigravity, linha de comando, windows, programação]
 ---
 
 Se você instalou o **Antigravity CLI** no Windows e ficou olhando para o terminal pensando “tá, e agora eu digito o quê?”, calma. O robô não exige um ritual secreto, três velas e um doutorado em PowerShell.
 
-O comando principal é o `agy`, a interface de terminal do Google Antigravity. Com ele, você abre uma sessão de agente dentro da pasta do projeto, conversa com a IA, pede alterações no código, executa comandos e revisa os arquivos modificados — tudo sem sair do terminal.
+O comando principal é o `agy`, a interface de terminal do Google Antigravity. Com ele, você abre uma sessão de agente dentro da pasta do projeto, conversa com a IA, pede alterações no código, executa comandos e revisa os arquivos modificados, tudo sem sair do terminal.
 
-Abaixo está o caminho mais direto para sair do “instalei” e chegar ao “estou usando”.
+Abaixo está o caminho mais direto para sair do “instalei” e chegar ao “estou usando”. E, agora, com a parte que muita gente quer saber: como deixar o agente mais autônomo sem entregar as chaves da casa para ele sair reformando tudo.
 
 <figure>
   <img src="https://raw.githubusercontent.com/google-antigravity/antigravity-cli/main/agy-cli-demo.gif" alt="Demonstração animada do Antigravity CLI funcionando no terminal" loading="lazy">
@@ -23,7 +23,7 @@ O Antigravity CLI é a versão de terminal do Google Antigravity. Em vez de abri
 
 Ele consegue entender a estrutura do código, propor e fazer alterações em vários arquivos, chamar ferramentas e executar comandos com sua permissão. O projeto oficial descreve a ferramenta como uma interface otimizada para teclado, sessões remotas e conexões por SSH.
 
-Traduzindo para a vida real: você pode abrir uma pasta, pedir “crie um script Python que leia esta API”, revisar o diff e mandar o agente executar um teste. A IA trabalha, mas o terminal continua mostrando o que está acontecendo — nada de aceitar uma reforma completa na casa sem olhar o orçamento primeiro.
+Traduzindo para a vida real: você pode abrir uma pasta, pedir “crie um script Python que leia esta API”, revisar o diff e mandar o agente executar um teste. A IA trabalha, mas o terminal continua mostrando o que está acontecendo, nada de aceitar uma reforma completa na casa sem olhar o orçamento primeiro.
 
 ## 1. Instalar ou atualizar pelo PowerShell
 
@@ -86,7 +86,7 @@ agy --version
 agy --help
 ```
 
-O `--version` mostra se a ferramenta está acessível. Já o `--help` apresenta as opções disponíveis na versão instalada — e isso é importante porque comandos e recursos podem mudar entre versões.
+O `--version` mostra se a ferramenta está acessível. Já o `--help` apresenta as opções disponíveis na versão instalada, e isso é importante porque comandos e recursos podem mudar entre versões.
 
 O Antigravity também tem comandos para executar uma solicitação inicial de forma interativa ou não interativa:
 
@@ -128,7 +128,119 @@ Leia este projeto, explique como ele está organizado e não altere nenhum arqui
 
 Esse é um ótimo primeiro teste. Antes de pedir uma reforma geral no código, veja se o agente entendeu a casa.
 
-## 5. E o comando `agy status`?
+## 5. Como usar o Antigravity de maneira mais autônoma
+
+Agora vem o pedaço que motivou a atualização deste post. Se você usa algo como `agy --model --auto` e o CLI continua pedindo autorização para cada passo, há duas coisas diferentes que podem estar acontecendo: a flag pode estar incorreta ou a política de permissões ainda pode estar em `request-review`.
+
+Para iniciar uma sessão em modo automático, a forma documentada é:
+
+```powershell
+agy --mode auto
+```
+
+Se quiser indicar um modelo, confira primeiro o nome aceito pela sua versão com `agy --help` ou `/model`. Não copie automaticamente um nome de modelo visto em outro computador: modelos disponíveis e sintaxe podem variar.
+
+Também é possível alternar os modos dentro do CLI usando **Shift + Tab**. Quando o modo estiver ativo, a barra de status deve indicar `auto`. Se a opção não aparecer, o recurso pode não estar disponível para sua versão, conta ou instalação do sandbox.
+
+O modo `auto` aprova automaticamente edições no workspace e comandos seguros que rodam no sandbox. Comandos fora do sandbox, irreversíveis ou considerados arriscados ainda podem pedir confirmação. E isso não é defeito: é o agente tentando não transformar um `rm` mal interpretado no capítulo final da sua carreira.
+
+## 6. Menos interrupções sem liberar tudo
+
+Se você quer reduzir as pausas, mas ainda manter algum freio, use o gerenciador de permissões:
+
+```text
+/permissions
+```
+
+As regras seguem o formato `ação(alvo)`. Por exemplo, para permitir comandos Git sem confirmar cada vez:
+
+```text
+command(git)
+```
+
+Uma configuração mais seletiva pode permitir ferramentas comuns e manter ações perigosas fora da lista:
+
+```json
+{
+  "agentMode": "auto",
+  "permissions": {
+    "allow": [
+      "command(git)",
+      "command(npm)",
+      "command(pytest)",
+      "write_file(*)"
+    ],
+    "deny": [
+      "command(sudo)",
+      "command(rm -rf /)"
+    ]
+  }
+}
+```
+
+A sintaxe exata e os padrões aceitos podem mudar. Por isso, prefira criar as regras com `/permissions` e confira o resultado no próprio CLI. A ordem também importa: regras de bloqueio têm prioridade sobre perguntas, e perguntas têm prioridade sobre liberações.
+
+## 7. O modo `always-proceed` e o “YOLO”
+
+Dentro de `/config`, a política **Tool Permission** pode aparecer como `request-review`, `proceed-in-sandbox`, `always-proceed` ou `strict`, dependendo da versão.
+
+- `request-review`: pede confirmação antes das ações sensíveis.
+- `proceed-in-sandbox`: executa automaticamente o que couber no sandbox.
+- `always-proceed`: libera comandos, requisições e ferramentas sem pedir confirmação, salvo regras de pergunta ou bloqueio.
+- `strict`: aumenta a quantidade de confirmações.
+
+Também existe a opção de iniciar com:
+
+```powershell
+agy --dangerously-skip-permissions
+```
+
+O nome já vem com uma plaquinha de “não faça isso no escuro”. Essa opção aprova praticamente todas as solicitações de ferramentas sem prompt e deve ser reservada para um ambiente descartável, uma máquina de teste ou uma pasta sem dados importantes. Em um projeto real, `auto` mais regras específicas costuma ser uma escolha menos arriscada.
+
+## 8. Sobre o `settings.json` no Windows
+
+O arquivo global costuma ficar em:
+
+```text
+%USERPROFILE%\.gemini\antigravity-cli\settings.json
+```
+
+O JSON precisa ser um único objeto. Dois blocos separados no mesmo arquivo são JSON inválido e podem fazer a configuração inteira ser ignorada.
+
+Um exemplo conservador seria:
+
+```json
+{
+  "agentMode": "auto",
+  "toolPermission": "proceed-in-sandbox",
+  "permissions": {
+    "allow": [
+      "command(git)",
+      "command(npm)",
+      "command(pytest)",
+      "write_file(*)"
+    ],
+    "deny": [
+      "command(sudo)",
+      "command(rm -rf /)"
+    ]
+  }
+}
+```
+
+A configuração enviada por um leitor incluía `allowNonWorkspaceAccess: true`, `toolPermission: always-proceed` e `C:\Windows\System32` em `trustedWorkspaces`. Eu não recomendo essa combinação. Confiar na pasta do sistema, somar acesso fora do workspace e ainda liberar tudo é pedir para o agente trabalhar com um mapa grande demais e uma bússola pequena demais.
+
+Deixe em `trustedWorkspaces` apenas diretórios reais de projetos, como `C:\Users\TI\projetos`. Não coloque `C:\Windows\System32` ali só para eliminar avisos. E, antes de usar `always-proceed`, faça backup, trabalhe em uma pasta de teste e mantenha bloqueadas as operações destrutivas.
+
+Depois de salvar o arquivo, feche e abra o CLI novamente com:
+
+```powershell
+agy
+```
+
+Confira se a barra indica `auto` e teste primeiro uma tarefa reversível. Se o modo não ativar, rode `agy --help`, abra `/config` e veja se a versão realmente oferece o recurso.
+
+## 9. E o comando `agy status`?
 
 O material original deste guia sugere iniciar com:
 
@@ -151,23 +263,27 @@ e continue com:
 agy
 ```
 
-## 6. Comandos úteis dentro da sessão
+## 10. Comandos úteis dentro da sessão
 
 Depois que a interface estiver aberta, alguns comandos de barra ajudam a controlar a sessão:
 
 ```text
 /diff
 /usage
+/permissions
+/config
 /exit
 ```
 
 - `/diff` abre a revisão das alterações feitas pelo agente;
 - `/usage` mostra o consumo e a cota disponíveis;
+- `/permissions` gerencia as listas de permissão;
+- `/config` abre as configurações da sessão;
 - `/exit` encerra a sessão e devolve o controle ao terminal.
 
 A documentação também lista recursos como `/agents`, `/model`, `/tasks`, `/context` e `/plan`. Digite `/` dentro da interface para abrir o menu de comandos disponíveis na sua versão.
 
-## 7. Quando o CMD não reconhece `agy`
+## 11. Quando o CMD não reconhece `agy`
 
 Às vezes o PowerShell reconhece o comando, mas o CMD responde que “agy não é reconhecido como um comando interno ou externo”. O caso mais comum é o terminal antigo ainda não ter carregado as novas variáveis de ambiente.
 
@@ -189,7 +305,7 @@ C:\Users\PC\AppData\Local\agy\bin
 
 Se ela estiver correta no seu computador, adicione o caminho ao **PATH do Windows**. Lembre que `PC` é apenas o exemplo do guia; substitua pelo nome da conta de usuário usada na sua máquina.
 
-Depois de alterar o PATH, abra um terminal novo. A janela já aberta não costuma atualizar sozinha — ela não é vidente, infelizmente.
+Depois de alterar o PATH, abra um terminal novo. A janela já aberta não costuma atualizar sozinha, ela não é vidente, infelizmente.
 
 ## O primeiro teste recomendado
 
@@ -201,12 +317,14 @@ Crie um arquivo chamado hello.py com um programa que escreva "Olá, Antigravity"
 
 Assim você testa três coisas de uma vez: criação de arquivo, revisão das alterações e execução controlada. Se tudo estiver certo, avance para tarefas maiores.
 
-O Antigravity CLI não elimina a necessidade de revisar código. Ele reduz o trabalho braçal, acelera a exploração de um projeto e pode executar etapas por você — mas a tecla Enter continua tendo consequências. Use permissões com cuidado, mantenha backups e confira os diffs antes de aceitar uma mudança grande.
+O Antigravity CLI não elimina a necessidade de revisar código. Ele reduz o trabalho braçal, acelera a exploração de um projeto e pode executar etapas por você, mas a tecla Enter continua tendo consequências. Use permissões com cuidado, mantenha backups e confira os diffs antes de aceitar uma mudança grande.
 
 ## Fontes oficiais
 
 - [Documentação do Google Antigravity: primeiros passos](https://antigravity.google/docs/cli-getting-started?hl=pt-br)
-- [Documentação do Antigravity CLI](https://antigravity.google/docs/cli/)
+- [Modos de execução do Antigravity CLI](https://antigravity.google/docs/cli/modes/)
+- [Permissões do Antigravity](https://antigravity.google/docs/permissions/)
+- [Configurações do Antigravity](https://antigravity.google/docs/settings/)
 - [Referência oficial de comandos](https://antigravity.google/docs/cli/reference/)
 - [Repositório oficial do Antigravity CLI no GitHub](https://github.com/google-antigravity/antigravity-cli)
 - [Instalador oficial para PowerShell](https://antigravity.google/cli/install.ps1)
@@ -214,4 +332,4 @@ O Antigravity CLI não elimina a necessidade de revisar código. Ele reduz o tra
 
 O comando `agy` já abriu a porta. Agora só não deixe a inteligência artificial sair correndo pela casa sem você saber onde fica o quadro de luz. 😅
 
-Se este guia te ajudou a configurar o Antigravity CLI, você pode mandar uma mensagem via Pix para **pix@gean.me**. É opcional, qualquer valor é bem-vindo e você pode escrever um recado junto da transferência; as melhores mensagens podem aparecer nas próximas edições, sem promessa de publicação garantida. A redação aceita carinho, café e, aparentemente, Pix — porque servidor não funciona com aplauso. 😂
+Se este guia te ajudou a configurar o Antigravity CLI, você pode mandar uma mensagem via Pix para **pix@gean.me**. É opcional, qualquer valor é bem-vindo e você pode escrever um recado junto da transferência; as melhores mensagens podem aparecer nas próximas edições, sem promessa de publicação garantida. A redação aceita carinho, café e, aparentemente, Pix, porque servidor não funciona com aplauso. 😂
