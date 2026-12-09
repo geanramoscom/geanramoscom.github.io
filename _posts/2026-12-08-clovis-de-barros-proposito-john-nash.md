@@ -40,7 +40,7 @@ Mas a história aponta para uma pergunta honesta: **o que acontece quando o reco
 
 <figure>
   <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Guillaume_theatre_audience.jpg" alt="Ilustração antiga de uma plateia reunida em um teatro" loading="lazy">
-  <figcaption>Plateia em cartão-postal ilustrado por Albert Guillaume (1873–1942). <a href="https://commons.wikimedia.org/wiki/File:Guillaume_theatre_audience.jpg">Wikimedia Commons</a>, licença Public Domain Mark 1.0. Sem alterações; imagem ilustrativa, não representa o público da palestra narrada por Clóvis.</figcaption>
+  <figcaption>Plateia em cartão-postal ilustrado por Albert Guillaume (1873–1942). <a href="https://commons.wikimedia.org/wiki/File:Guillaume_theatre_audience.jpg">Wikimedia Commons</a>; a obra está em domínio público, indicada com Public Domain Mark 1.0. Sem alterações; imagem ilustrativa, não representa o público da palestra narrada por Clóvis.</figcaption>
 </figure>
 
 ## Propósito não é abandonar a ambição
