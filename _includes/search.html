@@ -1,9 +1,8 @@
-<form class="archive-search" role="search" id="archive-search-form" autocomplete="off">
+<form class="search-box" role="search" id="busca" autocomplete="off">
   <label class="sr-only" for="site-search-input">Pesquisar publicações</label>
-  <div class="archive-search-controls">
-    <div class="archive-search-field"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input id="site-search-input" type="search" placeholder="Encontre uma publicação..." aria-label="Pesquisar publicações"></div>
-    <button type="submit">Buscar</button>
+  <div class="relative">
+    <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+    <input id="site-search-input" class="field w-full search-field" type="search" placeholder="Encontre uma publicação…" aria-label="Pesquisar publicações">
   </div>
-  <div id="site-search-results" role="status" aria-live="polite"></div>
+  <div id="site-search-results" class="mt-3" role="status" aria-live="polite"></div>
 </form>
-<script defer src="{{ '/assets/js/search.js' | relative_url }}"></script>

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Contato
+icon: fa-solid fa-envelope
 permalink: /contato/
 ---
 Para entrar em contato, visite os canais oficiais publicados no [site Gean Ramos](https://geanramos.com/).

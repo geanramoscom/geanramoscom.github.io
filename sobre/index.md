@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Sobre
+icon: fa-solid fa-user
 permalink: /sobre/
 ---
 Um espaço onde compartilho ideias, experiências e descobertas sobre tecnologia, inteligência artificial, empreendedorismo e o mundo digital.

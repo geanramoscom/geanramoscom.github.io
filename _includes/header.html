@@ -1,12 +1,37 @@
 <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
-<header class="site-header">
-  <a href="{{ '/' | relative_url }}" class="avatar-link" aria-label="Página inicial"><img src="{{ '/img/logo.png' | relative_url }}" alt="" width="72" height="72"></a>
-  <div class="identity">
-    <a href="{{ '/' | relative_url }}" class="site-name">{{ site.title }}</a>
-    <nav class="site-nav" aria-label="Navegação principal">
-      {% for item in site.data.navigation %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
+<header class="site-header sticky top-0 z-40">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+    <a href="{{ '/' | relative_url }}" class="brand flex items-center gap-3" aria-label="{{ site.title }} — página inicial">
+      <img src="{{ site.logo_url | relative_url }}" alt="" width="36" height="36" class="brand-logo">
+      <span class="brand-name">{{ site.title }}</span>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-1" aria-label="Navegação principal">
+      {% for item in site.data.navigation %}
+      {% assign first_char = item.url | slice: 0 %}
+      <a href="{% if first_char == '#' %}{{ item.url }}{% else %}{{ item.url | relative_url }}{% endif %}" class="nav-link"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      {% endfor %}
     </nav>
+
+    <div class="flex items-center gap-2">
+      <a href="{{ '/arquivo/' | relative_url }}#busca" class="icon-btn" aria-label="Buscar publicações" title="Buscar">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+      </a>
+      {% include theme-toggle.html %}
+      <button type="button" class="icon-btn md:hidden" data-menu-toggle aria-controls="menu-mobile" aria-expanded="false" aria-label="Abrir menu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
   </div>
+
+  <nav id="menu-mobile" class="mobile-menu md:hidden" aria-label="Navegação móvel" hidden>
+    <div class="max-w-5xl mx-auto px-4 py-3 grid gap-1">
+      {% for item in site.data.navigation %}
+      {% assign first_char = item.url | slice: 0 %}
+      <a href="{% if first_char == '#' %}{{ item.url }}{% else %}{{ item.url | relative_url }}{% endif %}" class="nav-link flex items-center gap-3"{% if page.url == item.url %} aria-current="page"{% endif %}>
+        <i class="{{ item.icon }} w-5 text-center" aria-hidden="true"></i>{{ item.label }}
+      </a>
+      {% endfor %}
+    </div>
+  </nav>
 </header>
-<div class="theme-row">{% include theme-picker.html %}</div>
-<hr class="header-rule">

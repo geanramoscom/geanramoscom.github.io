@@ -10,12 +10,12 @@ document.addEventListener('DOMContentLoaded', function () {
   if (typeof renderMathInElement === 'function') {
     renderMathInElement(container, {
       delimiters: [
-        {left: '$$', right: '$$', display: true},
-        {left: '\\[', right: '\\]', display: true},
-        {left: '\\(', right: '\\)', display: false},
-        {left: '$', right: '$', display: false}
+        { left: '$$', right: '$$', display: true },
+        { left: '\\[', right: '\\]', display: true },
+        { left: '\\(', right: '\\)', display: false },
+        { left: '$', right: '$', display: false }
       ],
-      ignoredTags: ['script','noscript','style','textarea','pre','code'],
+      ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
       throwOnError: false,
       trust: false
     });

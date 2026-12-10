@@ -1,22 +1,32 @@
-# GeanRamos V2
+# Gean Ramos — v3
 
-Reconstrução independente com Jekyll e aparência editorial inspirada na família Pika.page. Temas claro, escuro e marrom, Google Sans Flex e Tailwind CSS v4 compilado.
+Blog em Jekyll (GitHub Pages) reconstruído do zero.
 
-## Preservação
-Mantidos sem alteração: `_posts/`, `img/`, `404.html`, `llms.txt`. URLs dos artigos: `/p/:title.html`. O domínio usa `CNAME`.
+## Regras do tema
+- **Ícones:** Font Awesome 7.3.1 via [cdnjs](https://cdnjs.com/libraries/font-awesome).
+- **Estilos utilitários:** Tailwind CSS 2.2.19 via [cdnjs](https://cdnjs.com/libraries/tailwindcss) (última versão publicada no cdnjs como folha de estilo pronta). Nada para compilar.
+- **Fontes:** Google Fonts — Fraunces (títulos), Inter (texto) e JetBrains Mono (código).
+- **Bordas:** todo arredondamento usa `4px` (variável `--radius` em `assets/css/site.css`).
+- **Temas:** claro e escuro, escolhidos pelo leitor no botão sol/lua do cabeçalho. A escolha fica salva no navegador; sem escolha, segue o sistema.
 
-## Desenvolvimento
-- `npm install`
-- `npm run css:build`
-- `bundle install`
-- `bundle exec jekyll serve`
+## Estrutura
+- `_layouts/`: `default`, `home`, `post`, `page`, `archive`
+- `_includes/`: `head`, `header`, `theme-toggle`, `footer`, `post-card`, `newsletter`, `share-buttons`, `search`
+- `assets/css/site.css`: cores dos dois temas (variáveis CSS), tipografia e componentes
+- `assets/js/site.js`: tema, menu móvel, busca, compartilhar, copiar código, progresso de leitura
+- `assets/js/math.js` (KaTeX) e `plyr-init.js` (vídeo) carregados só quando necessários
 
-A folha `assets/css/site.css` deve ser gerada pelo build antes de servir. Não publicar a branch V2 como produção sem build e validação. O conteúdo de `404.html` foi mantido literalmente nesta primeira etapa; a integração estética fica para a revisão final.
+## Front matter dos posts
+```yaml
+title: "Título"
+description: "Resumo usado no card e no SEO"
+img: "https://…/capa.jpg"   # opcional: capa
+tags: [IA, tecnologia]
+video_player: plyr          # opcional
+```
 
-## Arquitetura
-`_includes/head.html`, `header.html`, `theme-picker.html`, `footer.html`, `post-list.html`; `_layouts/default.html`, `home.html`, `archive.html`, `page.html`, `post.html`.
-
-A página de contato está em rascunho: não existe formulário sem endpoint autorizado. Publicação, newsletter e recursos removidos do site antigo não foram reativados automaticamente.
-
-## Status
-Primeira versão de código na branch de trabalho; não publicada e ainda sem testes de build concluídos.
+## Rodar localmente
+```
+bundle install
+bundle exec jekyll serve
+```

@@ -1,4 +1,15 @@
 - label: Início
   url: /
+  icon: fa-solid fa-house
+- label: Arquivo
+  url: /arquivo/
+  icon: fa-solid fa-box-archive
+- label: Tags
+  url: /tags/
+  icon: fa-solid fa-tags
 - label: Sobre
   url: /sobre/
+  icon: fa-solid fa-user
+- label: Newsletter
+  url: "#newsletter" # leva ao formulário no rodapé da página atual
+  icon: fa-solid fa-envelope-open-text

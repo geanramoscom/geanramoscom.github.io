@@ -1,24 +1,44 @@
 title: "Gean Ramos"
 description: "Tecnologia, inteligência artificial, empreendedorismo e ideias que saem do papel."
 author: "Gean Ramos"
-version: "2.0.0"
+version: "3.0.0"
 lang: pt-BR
 timezone: America/Belem
 url: "https://geanramos.com"
 baseurl: ""
 permalink: /p/:title.html
 logo_url: "/img/logo.png"
+img: "https://picsum.photos/460/270" # imagem padrão para posts sem "img"
+github_repo: "geanramoscom/geanramoscom.github.io"
+twitter_username: "geanramos" # sem o @; gera twitter:site e twitter:creator
+
+# Bibliotecas externas (todas via cdnjs / Google Fonts)
+cdn:
+  tailwind: "https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css"
+  fontawesome: "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+  katex: "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.19.1"
+  plyr: "https://cdnjs.cloudflare.com/ajax/libs/plyr/3.7.8"
+
+google_fonts: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+
+defaults:
+  - scope:
+      path: ""       # Aplica-se a todo o projeto
+      type: "posts"  # Alvo: apenas os arquivos dentro da pasta _posts
+    values:
+      layout: "post" # Injeta automaticamente o layout padrão do seu template (_layouts/post.html; o Jekyll usa o nome sem ".html")
+
 plugins:
   - jekyll-feed
   - jekyll-sitemap
 markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
 exclude:
   - README.md
-  - package.json
-  - package-lock.json
-  - node_modules
   - Gemfile
   - Gemfile.lock
-  - Gemfile.github-pages
-  - assets/css/input.css
+  - node_modules
   - .github

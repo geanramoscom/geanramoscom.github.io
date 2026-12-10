@@ -1,0 +1,21 @@
+{% assign p = include.post %}
+{% assign words = p.content | strip_html | number_of_words %}
+{% assign minutes = words | divided_by: 200 | plus: 1 %}
+<article class="post-card card group">
+  <a href="{{ p.url | relative_url }}" class="block h-full">
+    {% assign card_img = p.img | default: p.image | default: site.img %}
+    {% if card_img %}
+    <div class="post-card-media">
+      <img src="{{ card_img }}" alt="" loading="lazy" decoding="async">
+    </div>
+    {% endif %}
+    <div class="p-5">
+      <div class="meta text-xs flex flex-wrap items-center gap-x-3 gap-y-1 mb-2">
+        <time datetime="{{ p.date | date_to_xmlschema }}"><i class="fa-regular fa-calendar" aria-hidden="true"></i> {{ p.date | date: '%d/%m/%Y' }}</time>
+        <span><i class="fa-regular fa-clock" aria-hidden="true"></i> {{ minutes }} min</span>
+      </div>
+      <h3 class="post-card-title">{{ p.title | escape }}</h3>
+      {% if p.description %}<p class="muted text-sm mt-2 line-clamp">{{ p.description | strip_html | truncate: 150 }}</p>{% endif %}
+    </div>
+  </a>
+</article>

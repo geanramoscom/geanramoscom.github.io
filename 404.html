@@ -1,101 +1,16 @@
 ---
+layout: default
 title: "Ops!"
+permalink: /404.html
 ---
-<!DOCTYPE html>
-<html lang="pt-BR">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-    {% assign seo_title = page.title | default: site.title %} {% if seo_title == site.title %} {% assign full_title = site.title %} {% else %} {% capture full_title %}{{ seo_title }} - {{ site.title }}{% endcapture %} {% endif %} {% assign seo_description = page.description | default: site.description | strip_html | strip_newlines | truncate: 160 %} {% assign seo_image = page.image | default: page.img | default: site.img %} {% assign seo_author = page.author | default: site.author | default: site.title %}
-    <title>{{ full_title | strip | escape }}</title>
-    <meta name="color-scheme" content="light dark">
-    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fff">
-    <meta name="theme-color" media="(prefers-color-scheme: dark)"  content="#000">
-    <link rel="icon" href="{{ '/favicon.ico' | absolute_url }}" sizes="any">
-    <link rel="icon" href="{{ '/favicon.png' | absolute_url }}" type="image/png">
-    <script defer data-domain="{{ '/' | absolute_url }}" src="https://plausible.io/js/script.outbound-links.js"></script>
-    <style>
-      * {
-        box-sizing: border-box;
-      }
-      html {
-        font-size: 18px;
-        height: 100%;
-      }
-      body {
-        background-color: light-dark(#fff, #211308);
-        color: light-dark(rgb(30, 30, 30), rgb(215, 215, 215));
-        display: flex;
-        font-family: "Google Sans Flex", "Roboto", Arial, sans-serif !important;
-        font-size: 1rem;
-        height: 100%;
-        justify-content: center;
-        line-height: 1.5;
-        margin: auto;
-        max-width: 32rem;
-        padding: 3rem 1rem;
-        text-align: center;
-      }
-      h1 {
-        font-size: 2rem;
-        letter-spacing: -0.33px;
-        line-height: 1.1;
-        margin: 0;
-      }
-      main {
-        margin: auto;
-      }
-      img {
-        display: inline-block;
-        margin-block-end: 0.75rem;
-      }
-      a {
-        color: light-dark(rgb(37, 99, 235), rgb(96, 165, 250));
-        text-decoration-thickness: 1px;
-        text-underline-offset: 2px;
-      }
-      .button {
-        align-items: center;
-        background-color: light-dark(rgb(37, 99, 235), rgb(235, 170, 7));
-        border: 0;
-        border-radius: 4px;
-        color: light-dark(#fff, #000);
-        display: inline-flex;
-        font-size: 1rem;
-        font-weight: 500;
-        height: 2.5rem;
-        justify-content: center;
-        line-height: 1.5;
-        margin: 0.5rem 0.5rem;
-        padding: 0 1.5rem;
-        text-align: center;
-        text-decoration: none;
-        &:first-of-type {
-          padding-inline-start: 1.375rem;
-        }
-        &:last-of-type {
-          padding-inline-end: 1.375rem;
-        }
-      }
-    </style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
-  </head>
-
-  <body>
-    <main>
-      <img src="{{ '/' | absolute_url }}img/erro-404.png" aria-hidden="true" width="80" height="87" alt="Constrangedor!">
-      <h1>
-        Bem, isso é constrangedor…
-      </h1>
-      <p>
-        Desculpe, não conseguimos encontrar a página que você estava procurando no {{ '/' | absolute_url }}. Verifique o URL novamente</a>.
-      </p>
-      <p>
-        <a class="button" href="javascript:window.history.back();">&larr; Voltar</a>
-        <a class="button" href="{{ '/' | absolute_url }}">Home &rarr;</a>
-      </p>
-    </main>
-  </body>
-</html>
+<section class="max-w-xl mx-auto px-4 sm:px-6 py-20 text-center">
+  <img src="{{ '/img/erro-404.png' | relative_url }}" alt="" width="80" height="87" class="mx-auto mb-6">
+  <p class="eyebrow justify-center"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Erro 404</p>
+  <h1 class="post-title mt-3">Bem, isso é constrangedor…</h1>
+  <p class="muted mt-4">Não encontramos a página que você procurava. Verifique o endereço ou tente uma busca no arquivo.</p>
+  <div class="mt-8 flex flex-wrap gap-2 justify-center">
+    <a class="btn btn-ghost" href="javascript:history.back()"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Voltar</a>
+    <a class="btn btn-primary" href="{{ '/' | relative_url }}"><i class="fa-solid fa-house" aria-hidden="true"></i> Início</a>
+    <a class="btn btn-ghost" href="{{ '/arquivo/' | relative_url }}#busca"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Buscar</a>
+  </div>
+</section>

@@ -1,7 +1,12 @@
 ---
 layout: default
 ---
-<article class="prose">
-<h1>{{ page.title | escape }}</h1>
-{{ content }}
+<article class="max-w-3xl mx-auto px-4 sm:px-6 pt-12 sm:pt-16">
+  <header class="mb-8">
+    <h1 class="post-title">{% if page.icon %}<i class="{{ page.icon }} title-icon" aria-hidden="true"></i> {% endif %}{{ page.title | escape }}</h1>
+    {% if page.description %}<p class="post-lead muted">{{ page.description }}</p>{% endif %}
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
 </article>

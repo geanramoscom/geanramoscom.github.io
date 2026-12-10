@@ -1,12 +1,21 @@
 ---
 layout: page
 title: Tags
+icon: fa-solid fa-tags
+description: Navegue pelos assuntos do blog.
 permalink: /tags/
 ---
 {% assign sorted_tags = site.tags | sort %}
+<div class="not-prose flex flex-wrap gap-2 mb-10">
+{% for tag in sorted_tags %}<a class="tag" href="#{{ tag[0] | slugify }}"><i class="fa-solid fa-hashtag" aria-hidden="true"></i>{{ tag[0] | escape }} <span class="tag-count">{{ tag[1].size }}</span></a>{% endfor %}
+</div>
 {% for tag in sorted_tags %}
-<section id="{{ tag[0] | slugify }}" class="tag-section">
-<h2>{{ tag[0] | escape }} ({{ tag[1].size }})</h2>
-<ul>{% for post in tag[1] %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endfor %}</ul>
+<section id="{{ tag[0] | slugify }}" class="not-prose tag-section">
+  <h2 class="year-heading"><i class="fa-solid fa-hashtag" aria-hidden="true"></i> {{ tag[0] | escape }} <span class="muted text-sm font-normal">({{ tag[1].size }})</span></h2>
+  <ul class="archive-list">
+  {% for post in tag[1] %}
+    <li><a class="archive-item" href="{{ post.url | relative_url }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d/%m/%y' }}</time><span class="archive-title">{{ post.title | escape }}</span><i class="fa-solid fa-arrow-right archive-arrow" aria-hidden="true"></i></a></li>
+  {% endfor %}
+  </ul>
 </section>
 {% endfor %}

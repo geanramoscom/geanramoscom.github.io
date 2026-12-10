@@ -1,11 +1,16 @@
-<aside class="newsletter" aria-label="Newsletter">
-  <div class="newsletter-inner">
-    <p class="newsletter-title">Gostou do conteúdo? Receba os próximos textos no seu e-mail ou acompanhe pelo <a href="https://feeds.feedburner.com/geanramos">RSS</a>.</p>
-    <form method="post" action="https://app.thestories.cc/subscription/form" class="newsletter-form">
-      <input type="hidden" name="nonce">
-      <input type="hidden" name="l" value="03c3462d-f06b-42ec-a5ee-0e2335ce5091">
-      <label class="sr-only" for="newsletter-email">Seu endereço de e-mail</label>
-      <div class="newsletter-controls"><input type="email" id="newsletter-email" name="email" placeholder="Seu endereço de e-mail..." autocomplete="email" required><button type="submit">Inscrever-se</button></div>
-    </form>
+<aside id="newsletter" class="newsletter card p-6 sm:p-8" aria-label="Newsletter" tabindex="-1">
+  <div class="flex items-start gap-4">
+    <span class="newsletter-icon" aria-hidden="true"><i class="fa-solid fa-envelope-open-text"></i></span>
+    <div class="flex-1">
+      <h2 class="newsletter-title">Gostou do conteúdo?</h2>
+      <p class="muted text-sm mt-1">Receba os próximos textos no seu e-mail ou acompanhe pelo <a href="https://feeds.feedburner.com/geanramos">RSS</a>.</p>
+      <form method="post" action="https://app.thestories.cc/subscription/form" class="mt-4 flex flex-col sm:flex-row gap-2">
+        <input type="hidden" name="nonce">
+        <input type="hidden" name="l" value="03c3462d-f06b-42ec-a5ee-0e2335ce5091">
+        <label class="sr-only" for="newsletter-email">Seu endereço de e-mail</label>
+        <input class="field flex-1" type="email" id="newsletter-email" name="email" placeholder="seu@email.com" autocomplete="email" required>
+        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Inscrever-se</button>
+      </form>
+    </div>
   </div>
 </aside>

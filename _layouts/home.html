@@ -1,11 +1,60 @@
 ---
 layout: default
 ---
-<article class="prose">
-<h1>Bem-vindos</h1>
-<p>Você chegou ao espaço de <strong>Gean Ramos</strong>, onde compartilho tecnologia, projetos, ideias e um pouco da vida fora das telas.</p>
-<blockquote>A vida não precisa estar resolvida para ser vivida.</blockquote>
-<h2>Últimas publicações</h2>
-</article>
-{% include post-list.html posts=site.posts limit=10 %}
-<p class="archive-link"><a href="{{ '/arquivo/' | relative_url }}">Ver todo o arquivo</a></p>
+<section class="hero">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-20 grid gap-8 md:grid-cols-5 items-center">
+    <div class="md:col-span-3">
+      <p class="eyebrow"><i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i> Bem-vindos</p>
+      <h1 class="hero-title mt-3">Tecnologia, projetos, ideias e um pouco da vida fora das telas.</h1>
+      <p class="muted text-lg mt-4">Você chegou ao espaço de <strong class="text-strong">{{ site.author }}</strong>, onde compartilho o que aprendo, o que construo e aquilo que desperta minha curiosidade.</p>
+      <div class="mt-6 flex flex-wrap gap-2">
+        <a href="{{ '/arquivo/' | relative_url }}" class="btn btn-primary"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Ler o arquivo</a>
+        <a href="{{ '/sobre/' | relative_url }}" class="btn btn-ghost"><i class="fa-solid fa-user" aria-hidden="true"></i> Sobre mim</a>
+      </div>
+    </div>
+    <blockquote class="hero-quote md:col-span-2">
+      <i class="fa-solid fa-quote-left" aria-hidden="true"></i>
+      <p>A vida não precisa estar resolvida para ser vivida.</p>
+    </blockquote>
+  </div>
+</section>
+
+<div class="max-w-5xl mx-auto px-4 sm:px-6">
+  {% assign latest = site.posts.first %}
+  {% if latest %}
+  {% assign words = latest.content | strip_html | number_of_words %}
+  {% assign minutes = words | divided_by: 200 | plus: 1 %}
+  <section aria-labelledby="destaque" class="mt-12">
+    <h2 id="destaque" class="section-title"><i class="fa-solid fa-star" aria-hidden="true"></i> Mais recente</h2>
+    <article class="featured card mt-4">
+      <a href="{{ latest.url | relative_url }}" class="grid md:grid-cols-2">
+        {% assign featured_img = latest.img | default: latest.image | default: site.img %}
+        {% if featured_img %}
+        <div class="featured-media"><img src="{{ featured_img }}" alt="" decoding="async"></div>
+        {% endif %}
+        <div class="p-6 sm:p-8 flex flex-col justify-center {% unless featured_img %}md:col-span-2{% endunless %}">
+          <div class="meta text-xs flex flex-wrap gap-x-3 gap-y-1 mb-3">
+            <time datetime="{{ latest.date | date_to_xmlschema }}"><i class="fa-regular fa-calendar" aria-hidden="true"></i> {{ latest.date | date: '%d/%m/%Y' }}</time>
+            <span><i class="fa-regular fa-clock" aria-hidden="true"></i> {{ minutes }} min de leitura</span>
+          </div>
+          <h3 class="featured-title">{{ latest.title | escape }}</h3>
+          {% if latest.description %}<p class="muted mt-3">{{ latest.description | strip_html | truncate: 220 }}</p>{% endif %}
+          <span class="read-more mt-5">Continuar lendo <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </div>
+      </a>
+    </article>
+  </section>
+  {% endif %}
+
+  <section aria-labelledby="ultimas" class="mt-14">
+    <div class="flex items-end justify-between gap-4">
+      <h2 id="ultimas" class="section-title"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Últimas publicações</h2>
+      <a href="{{ '/arquivo/' | relative_url }}" class="text-sm link-accent">Ver tudo <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 mt-4">
+      {% for post in site.posts offset:1 limit:9 %}
+        {% include post-card.html post=post %}
+      {% endfor %}
+    </div>
+  </section>
+</div>

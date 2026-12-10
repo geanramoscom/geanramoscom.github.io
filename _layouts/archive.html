@@ -1,14 +1,32 @@
 ---
 layout: default
 ---
-<h1>Arquivo</h1>
-<p>Todos os textos publicados, do mais recente ao mais antigo. Busque por um assunto ou explore os artigos abaixo.</p>
-{% include search.html %}
-<div id="archive-list">
-{% assign current_year = '' %}
-{% for post in site.posts %}
-  {% assign year = post.date | date: '%Y' %}
-  {% if year != current_year %}<h2 class="year-heading">{{ year }}</h2>{% assign current_year = year %}{% endif %}
-  <div class="archive-entry"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d/%m' }}</time><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></div>
-{% endfor %}
+<div class="max-w-3xl mx-auto px-4 sm:px-6 pt-12 sm:pt-16">
+  <header class="mb-8">
+    <h1 class="post-title"><i class="fa-solid fa-box-archive title-icon" aria-hidden="true"></i> Arquivo</h1>
+    <p class="post-lead muted">{{ site.posts.size }} textos publicados, do mais recente ao mais antigo. Busque por um assunto ou explore a lista abaixo.</p>
+  </header>
+
+  {% include search.html %}
+
+  <div id="archive-list" class="mt-10">
+  {% assign current_year = '' %}
+  {% for post in site.posts %}
+    {% assign year = post.date | date: '%Y' %}
+    {% if year != current_year %}
+      {% unless forloop.first %}</ul>{% endunless %}
+      <h2 class="year-heading">{{ year }}</h2>
+      <ul class="archive-list">
+      {% assign current_year = year %}
+    {% endif %}
+      <li>
+        <a href="{{ post.url | relative_url }}" class="archive-item">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d/%m' }}</time>
+          <span class="archive-title">{{ post.title | escape }}</span>
+          <i class="fa-solid fa-arrow-right archive-arrow" aria-hidden="true"></i>
+        </a>
+      </li>
+    {% if forloop.last %}</ul>{% endif %}
+  {% endfor %}
+  </div>
 </div>

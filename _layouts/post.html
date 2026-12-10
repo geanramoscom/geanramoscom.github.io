@@ -1,16 +1,56 @@
 ---
 layout: default
 ---
-<article class="prose h-entry">
-  <h1 class="p-name">{{ page.title | escape }}</h1>
-  <div class="e-content">{{ content }}</div>
-  {% include share-buttons.html %}
-  <footer class="post-meta">
-    {% if page.tags.size > 0 %}<p>{% for tag in page.tags %}<a class="post-tag" href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag | escape }}</a>{% endfor %}</p>{% endif %}
-    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d/%m/%Y' }}</time>
-  </footer>
+{% assign words = content | strip_html | number_of_words %}
+{% assign minutes = words | divided_by: 200 | plus: 1 %}
+<div class="reading-progress" aria-hidden="true"><span data-reading-progress></span></div>
+
+<article class="h-entry">
+  <header class="max-w-3xl mx-auto px-4 sm:px-6 pt-12 sm:pt-16">
+    <nav class="text-sm muted mb-6" aria-label="Trilha">
+      <a href="{{ '/' | relative_url }}">Início</a> <i class="fa-solid fa-chevron-right text-xs mx-1" aria-hidden="true"></i> <a href="{{ '/arquivo/' | relative_url }}">Arquivo</a>
+    </nav>
+    {% if page.tags.size > 0 %}
+    <div class="flex flex-wrap gap-2 mb-4">
+      {% for tag in page.tags %}<a class="tag" href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}"><i class="fa-solid fa-hashtag" aria-hidden="true"></i>{{ tag | escape }}</a>{% endfor %}
+    </div>
+    {% endif %}
+    <h1 class="post-title p-name">{{ page.title | escape }}</h1>
+    {% if page.description %}<p class="post-lead muted p-summary">{{ page.description | strip_html }}</p>{% endif %}
+    <div class="meta text-sm flex flex-wrap items-center gap-x-4 gap-y-2 mt-6 pb-6 post-meta-line">
+      <span class="flex items-center gap-2"><img src="{{ site.logo_url | relative_url }}" alt="" width="28" height="28" class="brand-logo"> <span class="p-author">{{ page.author | default: site.author }}</span></span>
+      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}"><i class="fa-regular fa-calendar" aria-hidden="true"></i> {{ page.date | date: '%d/%m/%Y' }}</time>
+      <span><i class="fa-regular fa-clock" aria-hidden="true"></i> {{ minutes }} min de leitura</span>
+    </div>
+  </header>
+
+  {% assign cover_img = page.img | default: page.image | default: site.img %}
+  {% if cover_img %}
+  <figure class="max-w-4xl mx-auto px-4 sm:px-6 mt-8">
+    <img class="post-cover" src="{{ cover_img }}" alt="{{ page.image_alt | default: '' | escape }}" decoding="async">
+  </figure>
+  {% endif %}
+
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 mt-10">
+    <div class="prose e-content">
+      {{ content }}
+    </div>
+
+    {% include share-buttons.html %}
+
+    <nav class="grid gap-4 sm:grid-cols-2 mt-12" aria-label="Outros artigos">
+      {% if page.previous %}
+      <a class="pager card p-5" href="{{ page.previous.url | relative_url }}">
+        <span class="text-xs muted"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Anterior</span>
+        <span class="pager-title">{{ page.previous.title | escape }}</span>
+      </a>
+      {% else %}<span></span>{% endif %}
+      {% if page.next %}
+      <a class="pager card p-5 sm:text-right" href="{{ page.next.url | relative_url }}">
+        <span class="text-xs muted">Próximo <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        <span class="pager-title">{{ page.next.title | escape }}</span>
+      </a>
+      {% endif %}
+    </nav>
+  </div>
 </article>
-<nav class="prev-next" aria-label="Outros artigos">
-  {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title | escape }}</a>{% endif %}
-  {% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title | escape }} →</a>{% endif %}
-</nav>
