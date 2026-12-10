@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "John Nash podia ter ido embora. Em vez disso, ficou para ouvir Clóvis"
-description: "A história da primeira grande palestra de Clóvis de Barros Filho com John Nash na plateia levanta uma pergunta sobre propósito, reconhecimento e o valor de ajudar alguém."
+title: "John Nash na plateia: a 1ª palestra de Clóvis de Barros"
+description: "Oito mil pessoas e um Nobel na primeira fila. A história de Clóvis de Barros Filho levanta uma pergunta poderosa sobre propósito."
 date: 2026-12-08 22:57:18 -03:00
 tags: [Clóvis de Barros Filho, John Nash, propósito, carreira, histórias]
 image: "https://commons.wikimedia.org/wiki/Special:FilePath/Lecturehall.JPG"

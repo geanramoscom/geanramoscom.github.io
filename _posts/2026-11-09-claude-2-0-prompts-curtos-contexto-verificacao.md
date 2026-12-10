@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Você ainda usa o Claude como se ele fosse o Claude 2.0"
-description: "A era dos prompts gigantes está mudando. O que importa agora é definir o resultado, fornecer contexto, mostrar uma boa referência e explicar como a IA deve verificar o próprio trabalho."
+title: "Você ainda usa o Claude como se fosse 2023"
+description: "Prompts gigantes ficaram para trás. Defina o resultado, dê contexto, mostre uma boa referência e ensine a IA a conferir o próprio trabalho."
 date: 2026-11-09 09:33:20 -03:00
 tags: [inteligência artificial, Claude, prompts, produtividade, programação]
 ---

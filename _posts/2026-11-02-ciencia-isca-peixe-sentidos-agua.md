@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "O peixe não está vendo só a minhoca: ele está lendo cheiro, vibração e temperatura"
-description: "A isca funciona porque conversa com vários sentidos do peixe, da linha lateral à visão, do cheiro à temperatura da água."
+title: "O peixe vê o anzol e morde mesmo assim. A ciência explica"
+description: "Cheiro, vibração, cor e temperatura: a isca engana vários sentidos ao mesmo tempo. Entenda o que acontece com o peixe antes da fisgada."
 date: 2026-11-02 23:39:16 -0300
 tags: [ciência, natureza, pesca, animais]
 ---

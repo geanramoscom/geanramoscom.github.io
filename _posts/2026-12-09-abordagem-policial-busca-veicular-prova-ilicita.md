@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Quando a polícia pode revistar um carro? Entenda sem juridiquês"
-description: "Abordagem, busca no veículo e prova ilícita: explicamos o que a lei brasileira exige, com exemplos simples e sem transformar um relato de vídeo em caso comprovado."
+title: "A polícia pode revistar seu carro? Veja o que diz a lei"
+description: "Abordagem não é carta branca para revista. Entenda quando a busca no veículo é legal e quando a prova pode ser anulada, sem juridiquês."
 date: 2026-12-09 00:21:28 -03:00
 tags: [direito, segurança pública, polícia, processo penal, cidadania]
 image: "/assets/images/2026-12-09-abordagem-policial-pistas.svg"

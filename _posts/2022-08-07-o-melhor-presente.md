@@ -1,7 +1,7 @@
 ---
-title: "O melhor presente"
+title: "O presente que chegou num domingo e mudou uma família"
 date: "2022-08-07"
-description: "Como dizia Hemingway, de todos os presentes da natureza para a raça humana."
+description: "Bruna esperava brinquedos, mas a surpresa dos pais era outra: a irmãzinha Beatriz. Uma história sobre o maior presente que alguém pode ganhar."
 tags: [memories]
 categories: [memories]
 ---

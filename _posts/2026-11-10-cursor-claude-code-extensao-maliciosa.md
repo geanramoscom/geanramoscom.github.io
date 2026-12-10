@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "O Claude Code que nunca existiu: como uma atualização falsa entrou no Cursor"
-description: "Uma extensão adulterada do Claude Code ficou cerca de 11 horas no marketplace do Cursor e tentou instalar uma porta SSH em computadores de desenvolvedores."
+title: "Claude Code falso ficou 11 horas à espreita no Cursor"
+description: "Uma extensão adulterada imitou a oficial e tentou abrir acesso SSH nos computadores de desenvolvedores. Veja como o golpe funcionou."
 date: 2026-11-10 21:06:20 -03:00
 tags: [segurança digital, inteligência artificial, Cursor, Claude Code, malware, programação]
 ---

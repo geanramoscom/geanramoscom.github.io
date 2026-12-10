@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Transformei 123 PDFs em uma biblioteca para agentes de IA. O objetivo não é ler mais, é vender melhor."
-description: "Converti 11.445 páginas de PDFs em Markdown para construir uma base de conhecimento comercial compartilhada entre agentes de IA. A estratégia por trás disso envolve campanhas, propostas, treinamento e crescimento de receita."
+title: "Transformei 123 PDFs em uma arma de vendas com IA"
+description: "11.445 páginas viraram Markdown e alimentam agentes de IA que criam campanhas, propostas e treinamentos. Veja a estratégia por trás disso."
 date: 2026-11-12 09:55:00 -03:00
 tags: [inteligência artificial, agentes de IA, vendas, marketing, Markdown, automação, negócios]
 ---

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "O pacote oficial do Sicoob que ninguém do Sicoob publicou - e que roubava seu certificado do Pix"
-description: "Investigação revela pacote falso no NuGet com nome do Sicoob que roubava certificados digitais e senhas usados no Pix. Os 11 pacotes de apoio continuam no ar."
+title: "Pacote falso do Sicoob roubava certificados usados no Pix"
+description: "Um pacote no NuGet usava o nome do Sicoob sem ser dele e capturava certificados digitais e senhas. E 11 pacotes de apoio continuam no ar."
 date: 2026-11-16 00:40:00 -03:00
 tags: [tecnologia, segurança, pix, sicoob, cibersegurança]
 image: "https://www.catureba.com.br/wp-content/uploads/2024/05/foto1-28.jpg"

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "As abas do Muse mostram a IA da Meta que vai além do chat"
-description: "Feed, Ideias, Metas e Biblioteca transformam o Muse em um agente que sugere, planeja e guarda tarefas. A parte de atividade e permissões também merece atenção."
+title: "Muse: a IA da Meta que planeja por você (e o que ela vê)"
+description: "Feed, Ideias, Metas e Biblioteca transformam o Muse em um agente pessoal. Mas o painel de atividade e as permissões merecem sua atenção."
 date: 2026-12-09 00:00:31 -03:00
 tags: [inteligência artificial, Meta, Muse, agentes de IA, privacidade, tecnologia]
 image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Man_using_smartphone.jpg/1280px-Man_using_smartphone.jpg"

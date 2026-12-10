@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Brasil entra na fila de autorização dos EUA para importar chips avançados de IA"
-description: "A nova regra americana não proíbe o Brasil de comprar chips de inteligência artificial, mas exige licença prévia e mira data centers que possam oferecer computação a empresas chinesas."
+title: "EUA põem o Brasil na fila para comprar chips de IA"
+description: "A nova regra americana exige licença prévia para chips avançados e mira data centers que possam servir empresas chinesas. Entenda o impacto."
 date: 2026-11-20 14:34:22 -03:00
 tags: [inteligência artificial, Brasil, Estados Unidos, China, Nvidia, geopolítica]
 image: "https://www.nvidia.com/content/dam/en-zz/Solutions/dgx-spark/nvidia-dgx-spark-family-bm-lg580-offset-left-d.jpg"

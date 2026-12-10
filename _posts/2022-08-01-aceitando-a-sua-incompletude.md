@@ -1,7 +1,7 @@
 ---
-title: "aceitando a sua incompletude."
+title: "O segredo que Manoel de Barros sabia sobre ser incompleto"
 date: "2022-08-01"
-description: "aceitando a sua incompletude."
+description: "Para o poeta, a maior riqueza do homem é a incompletude. Descubra por que aceitar suas faltas pode ser o passo mais libertador da sua vida."
 tags: [memories]
 categories: [memories]
 ---

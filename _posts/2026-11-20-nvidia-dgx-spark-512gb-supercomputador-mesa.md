@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Nvidia monta um ‘supercomputador de mesa’ com quatro DGX Spark e 512 GB de memória"
-description: "O DGX Spark HPC Developer Kit conecta quatro mini supercomputadores da Nvidia para rodar modelos de IA e simulações científicas localmente, com até 700 bilhões de parâmetros."
+title: "Nvidia cria supercomputador de mesa com 512 GB de memória"
+description: "Quatro DGX Spark conectados rodam modelos de até 700 bilhões de parâmetros e simulações científicas sem sair da sua mesa."
 date: 2026-11-20 14:22:58 -03:00
 tags: [Nvidia, inteligência artificial, supercomputação, DGX Spark, hardware]
 image: "https://blogs.nvidia.com/wp-content/uploads/2026/11/SC-Local-AI-DGX-Spark-Clusters-Blog-Header.jpg"

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "A IA respondeu algo proibido. Isso não quer dizer que invadiram o sistema"
-description: "Jailbreak e prompt injection exploram limites diferentes dos modelos de IA. Entenda o que acontece — e por que agentes com acesso a e-mail e dinheiro precisam de freios."
+title: "A IA disse o proibido. Mas ninguém hackeou o sistema"
+description: "Jailbreak e prompt injection exploram falhas diferentes. Entenda o perigo real quando agentes de IA têm acesso ao seu e-mail e ao seu dinheiro."
 date: 2026-12-08 22:57:18 -03:00
 tags: [inteligência artificial, segurança digital, prompt injection, jailbreak]
 image: "https://commons.wikimedia.org/wiki/Special:FilePath/Servers_in_a_Rack.jpg"

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Antes do hospital, houve uma sala, 27 mulheres e uma espera de décadas"
-description: "A história do Sírio-Libanês começou em 1921, quando Adma Jafet reuniu mulheres da comunidade sírio-libanesa para criar uma instituição que unisse medicina e filantropia."
+title: "27 mulheres, uma sala e o nascimento de um hospital gigante"
+description: "Em 1921, Adma Jafet reuniu mulheres imigrantes com um sonho ousado. Décadas depois, ele virou o Sírio-Libanês. A história que pouca gente conhece."
 date: 2026-11-02 23:39:16 -0300
 tags: [história, saúde, mulheres, empreendedorismo social]
 ---

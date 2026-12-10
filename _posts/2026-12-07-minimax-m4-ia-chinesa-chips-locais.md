@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "MiniMax M4: a IA chinesa que liderou um ranking aberto, mas ainda não liberou os pesos"
-description: "O MiniMax M4 chegou ao topo de um ranking de modelos abertos e foi projetado para aproveitar chips chineses. Mas os pesos ainda não estavam disponíveis para download."
+title: "MiniMax M4: a IA chinesa que chegou ao topo (com pegadinha)"
+description: "O modelo liderou um ranking de IAs abertas e foi feito para chips chineses. Só tem um detalhe: os pesos ainda não estavam disponíveis."
 date: 2026-12-07 13:09:46 -03:00
 tags: [inteligência artificial, MiniMax, China, modelos abertos, chips, NVIDIA, tecnologia]
 image: "https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp"

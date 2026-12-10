@@ -1,7 +1,7 @@
 ---
-title: "quero um marcus pra chamar de meu"
+title: "A amizade perfeita que esconde uma verdade incômoda"
 date: "2021-10-21T12:13:30+05:30"
-description: "se você olhar de longe, tudo parece perfeito. mas não se engane: talvez a grama do vizinho só seja mais verde porque é artificial."
+description: "Bruna e Marcus pareciam o par ideal desde 2008. Mas cuidado: às vezes a grama do vizinho só é mais verde porque é artificial."
 tags: [memories]
 ---
 

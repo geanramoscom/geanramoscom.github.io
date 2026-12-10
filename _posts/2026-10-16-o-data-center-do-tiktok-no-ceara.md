@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "O data center do TikTok no Ceará e a conta que pode ficar para o Brasil"
-description: "A nuvem parece invisível, mas o data center do TikTok no Ceará tem endereço, geradores, consumo de água e uma disputa judicial."
+title: "Data center do TikTok no Ceará: quem vai pagar essa conta?"
+description: "120 geradores a diesel, água subterrânea, energia de uma cidade e uma comunidade indígena sem consulta. O lado oculto da nuvem no Brasil."
 img: "https://imglink.cc/cdn/JCAw4GT2N0.jpg"
 date: 2026-10-16 15:00:00 -0300
 tags: [IA, tecnologia]

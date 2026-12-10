@@ -1,9 +1,8 @@
 ---
 layout: post
-title: Cingapura não ficou rica por mágica
+title: "O segredo de Cingapura para ficar rica não é mágica"
 date: 2026-11-28 09:30:22 -03:00
-description: Industrialização, abastecimento e habitação pública ajudam a explicar
-  Cingapura. Reconhecer essas políticas não exige ignorar restrições à liberdade.
+description: "Indústria, água e moradia pública explicam como uma ilha pequena virou potência. A história real é menos glamourosa e muito mais curiosa."
 tags:
 - Cingapura
 - infraestrutura

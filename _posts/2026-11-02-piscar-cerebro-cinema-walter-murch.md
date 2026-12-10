@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Você não pisca só porque o olho secou. Às vezes, o cérebro está cortando a cena"
-description: "A ideia de Walter Murch sobre o piscar como ponto de corte no cinema é fascinante, mas não transforma todo piscar em uma legenda dos nossos pensamentos."
+title: "Seu piscar pode ser um corte de cena do seu cérebro"
+description: "O editor Walter Murch notou que piscamos onde um filme deveria cortar. A ideia é fascinante, mas a ciência tem uma ressalva importante."
 date: 2026-11-02 23:39:16 -0300
 tags: [ciência, cinema, cérebro, percepção]
 ---

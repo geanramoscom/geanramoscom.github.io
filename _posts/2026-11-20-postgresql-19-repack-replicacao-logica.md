@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "PostgreSQL 19 chega com REPACK sem bloqueio e uma replicação lógica mais esperta"
-description: "A versão 19 do PostgreSQL facilita a reorganização de tabelas em produção, sincroniza sequências e melhora a consistência de leitura em réplicas."
+title: "PostgreSQL 19 chegou e vai salvar o sono de todo DBA"
+description: "REPACK sem bloqueio, sequências sincronizadas e réplicas mais consistentes: as novidades que deixam a produção bem menos assustadora."
 date: 2026-11-20 14:39:00 -03:00
 tags: [PostgreSQL, banco de dados, desenvolvimento, infraestrutura, código aberto]
 image: "https://www.postgresql.org/media/img/about/press/slonik_with_black_text_and_tagline.gif"

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "PT pede Pix de R$ 13 para fechar uma campanha milionária. E a conta virou treta de R$ 7 milhões"
-description: "O PT abriu uma vaquinha para arrecadar R$ 7 milhões e pagar despesas pendentes da campanha de Lula. O partido recebeu centenas de milhões do Fundo Eleitoral, mas a história não é exatamente a que viralizou."
+title: "PT pede Pix de R$ 13 para pagar dívida de R$ 7 milhões"
+description: "A vaquinha para quitar a campanha de Lula virou polêmica. O partido recebeu milhões do Fundo Eleitoral, mas a história real tem mais camadas."
 date: 2026-11-10 21:54:55 -03:00
 tags: [política, eleições 2026, PT, Lula, Pix, financiamento eleitoral]
 ---

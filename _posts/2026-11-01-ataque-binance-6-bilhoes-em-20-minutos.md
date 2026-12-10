@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "US$ 6,3 bilhões em 20 minutos: o ataque à Binance e a lição que começa em um notebook"
-description: "O maior roubo de criptomoedas já registrado expôs carteiras da Binance em dez blockchains. O que Binance, FBI e TRM Labs já confirmaram e o que esse ataque ensina sobre segurança."
+title: "O maior roubo cripto da história: US$ 6,3 bi em 20 minutos"
+description: "Dez blockchains atingidas e tudo pode ter começado num notebook. O que Binance, FBI e TRM Labs já confirmaram e como se proteger."
 date: 2026-11-01 09:15:00 -0300
 tags: [tecnologia, segurança, criptomoedas]
 ---

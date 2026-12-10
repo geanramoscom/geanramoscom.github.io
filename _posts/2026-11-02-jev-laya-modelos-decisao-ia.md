@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Jev não quer conversar com você. E talvez esse seja exatamente o ponto"
-description: "Modelos de decisão como Jev e Laya não tentam escrever uma resposta bonita. Eles classificam, pontuam e encaminham tarefas para outros sistemas."
+title: "Esta IA se recusa a conversar com você. E isso é genial"
+description: "Jev e Laya não escrevem textos bonitos: classificam, pontuam e decidem. Por que esses modelos podem ser mais úteis que qualquer chatbot."
 date: 2026-11-02 23:39:16 -0300
 tags: [inteligência artificial, tecnologia, Jev, Laya]
 ---

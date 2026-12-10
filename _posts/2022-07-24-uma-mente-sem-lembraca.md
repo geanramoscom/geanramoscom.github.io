@@ -1,7 +1,7 @@
 ---
-title: Esquecer ou Lembrar? Eis a Questão
+title: "Você apagaria um ex da memória? Pense duas vezes"
 date: 2022-07-24 15:11:47 -03:00
-description: Tentar apagar memórias pode parecer tentador, mas será que realmente ajuda? Despedidas são difíceis, mas apagar memórias não resolve.
+description: "Inspirado em Brilho Eterno de uma Mente sem Lembranças, este texto mostra por que deletar o passado pode custar caro demais."
 categories: memories
 tags: [memories]
 img: "https://image.tmdb.org/t/p/original/12imOn96zRI2EMHOjOxm2qNY2BA.jpg"

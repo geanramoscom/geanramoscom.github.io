@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "O Ergo é aberto — e o menor download tem 626 GB"
-description: "A Amazon liberou os pesos do Ergo, um modelo de IA de 1,1 trilhão de parâmetros. Só que download grátis, uso local, licença aberta e desempenho são histórias diferentes."
+title: "Amazon liberou uma IA gigante grátis: são 626 GB de download"
+description: "O Ergo tem 1,1 trilhão de parâmetros e pesos abertos. Mas download grátis, uso local, licença e desempenho são histórias bem diferentes."
 date: 2026-12-08 23:30:12 -03:00
 tags: [inteligência artificial, Amazon, Ergo, modelos abertos, AWS, IA generativa]
 image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/1920px-Datacenter_Server_Racks_%2822370909788%29.jpg"

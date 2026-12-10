@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Microsoft ofereceu uma saída para 60 mil pessoas. Mas isso não significa 60 mil demissões"
-description: "A Microsoft abriu um programa de saída voluntária para cerca de 60 mil funcionários enquanto aumenta os gastos com IA. O número assusta, mas a história é mais complexa do que ‘a IA roubou 60 mil empregos’."
+title: "Microsoft oferece saída a 60 mil funcionários em meio à IA"
+description: "Cerca de 27% da equipe global recebeu proposta de saída voluntária enquanto a empresa turbina os gastos com IA. Mas não são 60 mil demissões."
 date: 2026-11-10 21:37:59 -03:00
 tags: [inteligência artificial, mercado de trabalho, Microsoft, carreira, tecnologia]
 ---

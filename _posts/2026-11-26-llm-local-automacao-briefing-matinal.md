@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Eu parei de pedir conversa para o LLM local e dei a ele um emprego"
-description: "A experiência com n8n e Qwen mostra por que um modelo local pode ser mais útil com uma tarefa específica do que tentando agir como chatbot universal."
+title: "Parei de conversar com minha IA local e dei um emprego a ela"
+description: "Com n8n e Qwen, um modelo pequeno virou um assistente que entrega um briefing pela manhã. O segredo é dar uma tarefa, não um bate-papo."
 date: 2026-11-26 13:58:28 -03:00
 tags: [inteligência artificial, LLM local, automação, produtividade, n8n]
 ---

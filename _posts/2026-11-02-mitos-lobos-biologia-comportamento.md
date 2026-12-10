@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "O lobo do vídeo é quase uma fábula. A biologia é mais interessante"
-description: "Lobos formam famílias, cooperam e têm vida social complexa, mas várias frases virais sobre monogamia, inteligência e lealdade não resistem à checagem."
+title: "Tudo o que te contaram sobre lobos pode estar errado"
+description: "Monogâmicos, leais e mais espertos que cães? Vídeos virais transformaram o lobo em fábula. A biologia real é bem mais surpreendente."
 date: 2026-11-02 23:39:16 -0300
 tags: [ciência, animais, biologia, desinformação]
 ---

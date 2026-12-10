@@ -1,9 +1,8 @@
 ---
 layout: post
-title: Quem paga pelos descontos da Shopee?
+title: "A verdade sobre quem paga os descontos da Shopee"
 date: 2026-11-28 09:30:22 -03:00
-description: Cupons, frete e jogos têm uma conta por trás. Entenda como a Shopee ganha
-  dinheiro e por que lucro da Sea não é lucro de cada divisão.
+description: "Cupons, frete grátis e joguinhos parecem presente, mas alguém banca essa conta. Entenda como a Shopee ganha dinheiro com cada desconto."
 tags:
 - Shopee
 - comércio eletrônico

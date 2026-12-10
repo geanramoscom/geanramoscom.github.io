@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "O mapa do Strava está virando corretor de imóveis, mas ele também revela quem a cidade deixa de fora"
-description: "Pessoas estão usando o mapa de calor do Strava para escolher onde morar. A ideia parece genial, até percebermos que o mapa também carrega desigualdade, vieses e até histórias de bases militares reveladas por acidente."
+title: "Strava virou corretor de imóveis e revela um lado sombrio"
+description: "Gente usa o mapa de calor do app para escolher bairro. Mas os dados escondem desigualdade, vieses e até bases militares expostas por acidente."
 date: 2026-11-01 09:40:00 -0300
 tags: [tecnologia, dados, cidades, privacidade]
 ---

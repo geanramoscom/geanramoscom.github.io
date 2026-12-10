@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "100 usos do Jev: a ideia não é outra IA que conversa, é uma camada que decide"
-description: "Um vídeo apresenta 100 aplicações para modelos de decisão, de histórias geradas em tempo real a filtros de memória, vendas e correção de textos."
+title: "100 usos de uma IA que não conversa: ela decide"
+description: "Do conto gerado em tempo real a filtros de memória e vendas: o Jev mostra que a próxima revolução da IA pode ser silenciosa."
 date: 2026-11-02 23:39:16 -0300
 tags: [inteligência artificial, Jev, automação, produtividade]
 ---

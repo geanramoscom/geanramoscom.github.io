@@ -1,7 +1,7 @@
 ---
-title: "Final feliz"
+title: "Ela se apaixonou. Ele amava outra. E agora?"
 date: "2022-11-09"
-description: "Quando estava no final do ensino médio, a Ana Clara conheceu o Alexandre. Ela lembra como se fosse ontem."
+description: "Ana Clara caiu de amores por Alexandre no fim do ensino médio, mas ele já gostava de outra menina da sala. Será que essa história teve final feliz?"
 tags: [memories]
 categories: [memories]
 ---

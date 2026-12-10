@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Como configurar o Antigravity CLI de forma automática e autônoma no terminal"
-description: "Aprenda a configurar o Antigravity CLI v1.5.16 para executar comandos, editar arquivos e trabalhar com menos interrupções no terminal."
+title: "Antigravity CLI no modo autônomo: deixe a IA trabalhar"
+description: "Configure o Antigravity CLI v1.5.16 para executar comandos e editar arquivos sozinho, sem transformar cada passo em uma interrupção."
 date: 2026-12-02 18:19:26 -03:00
 tags: [inteligência artificial, antigravity, linha de comando, automação, programação]
 image: "https://raw.githubusercontent.com/google-antigravity/antigravity-cli/refs/heads/main/agy-cli-demo.gif"

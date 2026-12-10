@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Nod, da n8n: o agente pessoal gratuito que entrou na briga com Dots, Muse e Grokbot"
-description: "A n8n lançou o Nod, um agente pessoal open source que roda no seu computador, usa o modelo que você escolher e executa tarefas em apps e sites com aprovação antes de agir."
+title: "Nod: o agente de IA grátis da n8n que age por você"
+description: "Open source, roda no seu computador, usa o modelo que você escolher e executa tarefas em apps e sites, sempre pedindo aprovação antes."
 date: 2026-11-18 21:44:39 -03:00
 tags: [inteligência artificial, n8n, agentes de IA, automação, código aberto]
 ---

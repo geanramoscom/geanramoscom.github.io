@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Os R$ 161 bilhões do pacote fiscal somam uma lei de novembro e medidas novas"
-description: "O plano apresentado em 7 de dezembro prevê R$ 161,2 bilhões de impacto em 2027, mas o total inclui uma lei já aprovada, propostas ainda pendentes e economias condicionais."
+title: "Pacote de R$ 161 bilhões: o que tem por trás do número"
+description: "O valor anunciado em 7 de dezembro mistura uma lei já aprovada, propostas pendentes e economias que dependem de condições. Entenda a conta."
 date: 2026-12-09 00:00:31 -03:00
 tags: [economia, política econômica, orçamento, dívida pública, Brasil, mercado financeiro]
 image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Congresso_nacional.jpg/1280px-Congresso_nacional.jpg"

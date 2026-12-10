@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "O Nordeste é pobre apesar dos recursos? A pergunta está certa, a explicação não cabe num culpado só"
-description: "O Nordeste concentra recursos estratégicos e continua com renda média menor. Os dados são reais, mas a explicação exige história, instituições, infraestrutura e menos simplificação política."
+title: "Por que o Nordeste é pobre se tem tantas riquezas?"
+description: "Sol, vento, portos e agro de ponta, mas renda menor. A resposta não cabe em um único culpado e vai muito além do que dizem nas redes."
 date: 2026-11-02 23:39:16 -0300
 tags: [economia, política, Nordeste, desenvolvimento]
 ---

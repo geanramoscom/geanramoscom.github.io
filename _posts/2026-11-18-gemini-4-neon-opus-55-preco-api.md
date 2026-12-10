@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Gemini 4 Neon: Google encosta no Opus 5.5 e corta 25% do preço da API"
-description: "O Gemini 4 Neon chega com contexto de 1 milhão de tokens, quatro níveis de raciocínio e desempenho competitivo em programação, custando menos que o Claude Opus 5.5 por token."
+title: "Gemini 4 Neon encosta no Opus 5.5 e custa 25% menos"
+description: "1 milhão de tokens de contexto, quatro níveis de raciocínio e força em programação: o Google quer desempenho de ponta por um preço menor."
 date: 2026-11-18 22:43:46 -03:00
 tags: [inteligência artificial, Google, Gemini, programação, modelos de linguagem]
 image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png"

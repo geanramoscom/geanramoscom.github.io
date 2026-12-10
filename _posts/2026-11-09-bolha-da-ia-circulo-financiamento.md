@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "A bolha da IA não precisa estourar para dar prejuízo"
-description: "O dinheiro da inteligência artificial circula entre chips, nuvens, laboratórios e data centers. A tecnologia pode ser real, mas a conta depende de demanda, crédito e timing."
+title: "A bolha da IA pode te deixar no prejuízo sem nem estourar"
+description: "Nvidia vende chips, nuvens alugam, laboratórios compram e todos investem uns nos outros. Siga o dinheiro e veja onde mora o risco."
 date: 2026-11-09 15:34:56 -03:00
 tags: [inteligência artificial, economia, tecnologia, Nvidia, OpenAI, investimentos]
 ---

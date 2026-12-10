@@ -1,7 +1,7 @@
 ---
-title: "O amor vale a pena?"
+title: "Melhores amigos ou algo mais? A conexão que ninguém entendia"
 date: 2018-03-18T12:13:32+05:30
-description: "Os colegas que viam de fora, desconfiavam que aquilo ali não poderia ser só amizade, mas eles não ligavam: sabiam que aquela conexão era pra poucos."
+description: "Karol e Pedro se acharam no terceiro ano e criaram um laço que deixou os colegas desconfiados. Uma história de amor que poucos têm a sorte de viver."
 tags: [memories]
 ---
 

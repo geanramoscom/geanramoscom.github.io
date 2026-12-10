@@ -1,7 +1,7 @@
 ---
-title: "Amor é casa"
+title: "Ela jurou nunca mais amar. Aí a tequila mudou tudo"
 date: "2022-07-17"
-description: "Amor é casa"
+description: "Depois de um término digno de novela, Laura foi a uma festa, exagerou nos shots e acordou com um José misterioso no Instagram."
 tags: [memories]
 categories: [memories]
 ---

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Da imunidade parlamentar à corveta russa: duas crises que saíram do lugar esperado"
-description: "O caso Marcel van Hattem reacende o debate sobre o artigo 53, enquanto um ataque ucraniano em Benghazi leva a guerra para o Mediterrâneo."
+title: "Imunidade em xeque e guerra no Mediterrâneo: semana caótica"
+description: "O caso Marcel van Hattem reacende o debate sobre imunidade parlamentar, enquanto a Ucrânia ataca um navio russo na costa da Líbia."
 date: 2026-11-26 09:46:46 -03:00
 tags: [política, geopolítica, Brasil, Ucrânia, Rússia, Supremo Tribunal Federal]
 image: "https://www.camara.leg.br/internet/bancoimagem/banco/2026/10/img20261013182404925PEQ.jpg"

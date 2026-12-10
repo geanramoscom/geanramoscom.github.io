@@ -1,9 +1,8 @@
 ---
 layout: post
-title: Quem paga uma compra de US$ 52 bilhões? A dívida por trás da AB InBev
+title: "Como comprar a Budweiser por US$ 52 bilhões com dívida"
 date: 2026-11-28 09:30:22 -03:00
-description: A compra da Anheuser-Busch em 2008 combinou dívida e capital de acionistas.
-  Entenda quem assume o risco e por que faturamento não é caixa livre.
+description: "A compra da Anheuser-Busch em 2008 misturou empréstimos e dinheiro de acionistas. O truque de comprar com dinheiro emprestado tem um preço."
 tags:
 - educação financeira
 - dívida corporativa

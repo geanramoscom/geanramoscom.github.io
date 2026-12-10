@@ -1,7 +1,7 @@
 ---
-title: "Como seria o mundo sem você?"
+title: "E se você nunca tivesse nascido? A resposta vai te arrepiar"
 date: 2018-03-18T12:13:35+05:30
-description: "Quando estava no final do ensino médio, a Ana Clara conheceu o Alexandre. Ela lembra como se fosse ontem."
+description: "Um clássico de Natal mostra o que o mundo perderia sem você. Prepare o lenço: essa história muda o jeito de enxergar a própria vida."
 tags: [memories]
 ---
 

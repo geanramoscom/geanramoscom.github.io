@@ -1,9 +1,8 @@
 ---
 layout: post
-title: 'Imóvel em garantia: a parcela encolhe, mas o risco pode entrar em casa'
+title: "Dar sua casa como garantia: a parcela cai e o risco sobe"
 date: 2026-11-28 09:30:22 -03:00
-description: Parcela menor não garante economia. Compare CET, prazo, total pago e
-  o risco de perder o imóvel antes de trocar dívidas por um empréstimo com garantia.
+description: "Juntar dívidas e pagar menos por mês parece um alívio. Mas compare CET, prazo e total pago antes de colocar o seu imóvel em jogo."
 tags:
 - educação financeira
 - crédito com garantia

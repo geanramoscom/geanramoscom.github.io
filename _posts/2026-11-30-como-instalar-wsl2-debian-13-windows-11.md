@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Como instalar o WSL 2 com Debian 13 no Windows 11: guia completo"
-description: "Aprenda a instalar o WSL 2 com Debian 13 no Windows 11, configurar o ambiente Linux, atualizar pacotes e instalar ferramentas essenciais."
+title: "Linux dentro do Windows 11: instale o WSL 2 com Debian 13"
+description: "Passo a passo completo para rodar o Debian 13 no Windows 11: instalação, configuração, atualização e as ferramentas essenciais."
 date: 2026-11-30 11:01:39 -03:00
 tags: [WSL, "WSL 2", "Debian 13", "Windows 11", Linux, PowerShell, Microsoft, "código aberto", desenvolvimento]
 ---

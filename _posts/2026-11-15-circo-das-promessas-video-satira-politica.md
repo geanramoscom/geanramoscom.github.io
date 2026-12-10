@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "O circo das promessas: quando a política vira refrão"
-description: "Vídeo em tom de sátira transforma promessas, manchetes e desconfiança política em um espetáculo de palhaços, picadeiro e plateia cansada de esperar respostas."
+title: "O circo das promessas: a sátira que expõe a política"
+description: "Palhaços, picadeiro e uma plateia cansada de esperar. Um vídeo musical transforma promessas e manchetes políticas em um espetáculo de terror."
 date: 2026-11-15 09:23:14 -03:00
 tags: [política, cultura, internet, sátira, comunicação]
 ---

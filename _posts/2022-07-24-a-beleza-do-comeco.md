@@ -1,7 +1,7 @@
 ---
-title: "A beleza do começo"
+title: "Eles quase se cruzaram mil vezes até o destino agir"
 date: "2022-07-24"
-description: "A beleza do começo"
+description: "Ana Júlia e Pedro frequentaram os mesmos bares, praças e festas por anos. Foi numa quarta-feira qualquer que tudo finalmente aconteceu."
 tags: [memories]
 categories: [memories]
 ---

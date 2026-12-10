@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Gemini 4 Hydrogen: o Google colocou uma IA rápida no colo de todo mundo"
-description: "O novo modelo intermediário do Google aposta em velocidade, custo menor e acesso amplo. A jogada não é ser o mais poderoso da sala, e sim fazer bem o trabalho cotidiano."
+title: "Gemini 4 Hydrogen: a IA rápida e barata para todo mundo"
+description: "O Google não quis o modelo mais poderoso da sala, e sim o mais útil no dia a dia: rápido, barato e disponível para muito mais gente."
 date: 2026-11-09 15:34:56 -03:00
 tags: [inteligência artificial, Google, Gemini, tecnologia, modelos de linguagem]
 image: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-hydrogen__key-art__lockup__16-9.width-1300.jpg

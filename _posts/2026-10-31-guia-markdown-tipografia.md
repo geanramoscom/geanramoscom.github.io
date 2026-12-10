@@ -1,8 +1,8 @@
 ---
 layout: post
 video_player: plyr
-title: "Guia de Markdown e tipografia"
-description: "guia de boas-vindas, com exemplos de Markdown, fontes e vídeo incorporado para testar o visual do blog."
+title: "Todos os truques de Markdown que você precisa saber"
+description: "Títulos, listas, tabelas, código, fórmulas e vídeos: um guia visual completo para escrever posts bonitos e testar cada detalhe do blog."
 date: 2026-10-31 00:30:00 -0300
 tags: [Markdown, design, tecnologia, tutorial]
 ---

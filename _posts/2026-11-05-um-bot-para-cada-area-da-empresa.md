@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Um bot para cada área da empresa: produtividade ou uma nova reunião que nunca acaba?"
-description: "A ideia de criar equipes de agentes de IA promete cuidar de estratégia, operação, marketing e finanças enquanto você trabalha. Mas o ganho depende de contexto, limites e supervisão."
+title: "Um robô para cada setor da empresa: genial ou um pesadelo?"
+description: "Agentes de IA para vendas, finanças, marketing e reuniões trabalhando 24 horas. A promessa é tentadora, mas sem limites e supervisão vira caos."
 date: 2026-11-05 16:14:32 -03:00
 tags: [inteligência artificial, agentes de IA, automação, produtividade, negócios]
 ---

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Antigravity CLI no Windows: primeiros passos com agy no PowerShell e no CMD"
-description: "Veja como instalar, atualizar e usar o Antigravity CLI (agy) no Windows, com comandos para PowerShell, CMD, modo auto e permissões para trabalhar com menos interrupções."
+title: "Antigravity CLI no Windows: domine o agy em minutos"
+description: "Instale, atualize e use o agy no PowerShell e no CMD, com modo auto e permissões para a IA trabalhar com menos interrupções."
 date: 2026-12-02 15:48:37 -03:00
 tags: [inteligência artificial, antigravity, linha de comando, windows, programação]
 ---

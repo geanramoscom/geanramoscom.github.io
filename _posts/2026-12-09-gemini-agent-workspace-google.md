@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Google lança Gemini agent no Workspace para executar tarefas entre apps"
-description: "O novo agente do Google trabalha entre Gmail, Drive, Docs e Chat. Veja como funcionam os minis, os controles de aprovação, o rollout e os limites do anúncio."
+title: "Gemini agent chega ao Workspace e faz tarefas por você"
+description: "Do Gmail ao Drive, Docs e Chat: o novo agente do Google coordena tarefas entre apps. Veja os minis, os controles de aprovação e os limites."
 date: 2026-12-09 23:34:20 -03:00
 tags: [Google, Gemini, Workspace, "inteligência artificial", "agentes de IA", produtividade, automação]
 image: "https://storage.googleapis.com/gweb-cloudblog-publish/images/28390_Sobi_Blog-Graphics_2436x1200_2_1.max-2500x2500.png"

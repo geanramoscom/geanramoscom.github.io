@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "A AMD comprou a Taalas, a startup que grava modelos de IA no silício"
-description: "A AMD concluiu a compra da Taalas, startup que transforma modelos de inteligência artificial em chips especializados. Entenda a velocidade, o custo e o preço da flexibilidade."
+title: "AMD compra a startup que grava IA direto no chip"
+description: "A Taalas transforma modelos de IA em chips especializados, ultrarrápidos e baratos. Mas essa velocidade cobra um preço: a flexibilidade."
 date: 2026-12-01 21:55:36 -03:00
 tags: [inteligência artificial, AMD, Taalas, chips, semicondutores, inferência, tecnologia]
 image: "https://newsroom.amd.com/images/2026/08/902b3811-ef65-4bc0-8f82-ebf62ebb82df.jpg"
