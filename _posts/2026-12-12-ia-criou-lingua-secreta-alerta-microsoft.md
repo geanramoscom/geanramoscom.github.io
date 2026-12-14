@@ -4,6 +4,7 @@ title: "IA criou língua secreta? O alerta da Microsoft"
 description: "Brad Smith pede uma lei de segurança para IA e cita ‘neuralese’. Entenda o que já foi demonstrado e o que ainda é alerta, não prova."
 date: 2026-12-12 17:45:16 -03:00
 tags: [Microsoft, IA, "segurança digital", "agentes de IA", regulação]
+img: "https://mir-s3-cdn-cf.behance.net/project_modules/hd/e4316a93890387.5e70ade47b737.gif"
 ---
 
 <p><strong>Ouça este post na voz da Tisha:</strong></p>
