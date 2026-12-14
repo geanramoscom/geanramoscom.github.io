@@ -5,6 +5,8 @@ title: "Todos os truques de Markdown que você precisa saber"
 description: "Títulos, listas, tabelas, código, fórmulas e vídeos: um guia visual completo para escrever posts bonitos e testar cada detalhe do blog."
 date: 2026-10-31 00:30:00 -0300
 tags: [Markdown, design, tecnologia, tutorial]
+redirect_from:
+  - /p/guia-markdown-tipografia-stackedit.html
 ---
 
 ## Catálogo visual completo do tema
