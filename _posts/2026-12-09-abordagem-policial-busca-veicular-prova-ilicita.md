@@ -4,7 +4,7 @@ title: "A polícia pode revistar seu carro? Veja o que diz a lei"
 description: "Abordagem não é carta branca para revista. Entenda quando a busca no veículo é legal e quando a prova pode ser anulada, sem juridiquês."
 date: 2026-12-09 00:21:28 -03:00
 tags: [direito, segurança pública, polícia, processo penal, cidadania]
-image: "/assets/images/2026-12-09-abordagem-policial-pistas.svg"
+image: "https://policialpadrao.com.br/wp-content/uploads/2026/12/busca-pessoal.jpg"
 ---
 
 Imagine que alguém bata à sua porta dizendo: “Vim conferir se está tudo certo na sua casa”. Uma coisa é pedir um documento ou fazer uma pergunta. Outra, bem diferente, é entrar e abrir gavetas. Com um carro acontece algo parecido: **a polícia pode fazer uma abordagem**, mas isso não significa que qualquer revista esteja automaticamente autorizada.
