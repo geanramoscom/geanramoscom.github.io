@@ -4,7 +4,7 @@ title: "Muse: a IA da Meta que planeja por você (e o que ela vê)"
 description: "Feed, Ideias, Metas e Biblioteca transformam o Muse em um agente pessoal. Mas o painel de atividade e as permissões merecem sua atenção."
 date: 2026-12-09 00:00:31 -03:00
 tags: [inteligência artificial, Meta, Muse, agentes de IA, privacidade, tecnologia]
-image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Man_using_smartphone.jpg/1280px-Man_using_smartphone.jpg"
+image: "https://cdn.prod.website-files.com/61a3cf775cd6934b72878da5/6aaae5f912a7ccec37aa8486_main-image-blogpost-meta-lan%C3%A7a-muse-agente-de-ia-pessoal-que-executa-tarefas-pelo-usu%C3%A1rio_1x.webp"
 ---
 
 Se você abre o Muse, faz uma pergunta e fecha o aplicativo, pode ficar com a impressão de que ele é “só mais um chat com IA”. A demonstração enviada para esta pauta mostra outra coisa: **Feed, Ideias, Metas, Biblioteca — e um painel de atividade escondido atrás do ícone de perfil**.
