@@ -4,7 +4,7 @@ title: "Cloudflare libera Git grátis — mas há um teto"
 description: "O Artifacts chegou ao Workers Free, mas 100 MB totais e 1.000 operações por dia põem freio no hype. Entenda o que o Git da Cloudflare faz."
 date: 2026-12-13 07:51:39 -03:00
 tags: [Cloudflare, Artifacts, Git, IA, "agentes de IA", Workers, desenvolvimento]
-img: "https://blog.cloudflare.com/_image?href=https%3A%2F%2Fblog.cloudflare.com%2F_emdash%2Fapi%2Fmedia%2Ffile%2F01M9G40R3CVPVX3JY7KCBWCBQR.01M9G40REJA8PAYZ22WVT622KK.png&w=750&h=422&f=webp&fit=cover&position=center"
+img: "https://blog.cloudflare.com/_emdash/api/media/file/01M9G40R3CVPVX3JY7KCBWCBQR.01M9G40REJA8PAYZ22WVT622KK.png"
 ---
 
 <p><strong>Ouça este post na voz da Tisha:</strong></p>
