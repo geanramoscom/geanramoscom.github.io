@@ -3,7 +3,7 @@ title: "Claude no Workspace? O alerta escondido no beta"
 date: "2026-12-14 23:43:30 -03:00"
 description: "O Google anunciou modelos rivais para o Gemini Agent, mas o acesso é gradual e a beta dos minis tem limites de DLP e Vault."
 tags: [Google, Gemini, Workspace, segurança digital, agentes de IA]
-image: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Google-headquarters.jpg"
+image: "https://midias.software.com.br/wp-content/uploads/2026/05/claude-mac-app.webp"
 ---
 
 Amiga, o Google convidou modelos rivais para o Gemini Agent — mas o convite vem com crachá empresarial, não é uma porta aberta ao ChatGPT para qualquer conta. E o asterisco está onde importa: acesso aos dados, permissões e registros de segurança.
