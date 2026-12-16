@@ -8,7 +8,8 @@ url: "https://geanramos.com"
 baseurl: ""
 permalink: /p/:title.html
 logo_url: "/img/logo.png"
-img: "https://picsum.photos/460/270" # imagem padrão para posts sem "img"
+img: "https://picsum.photos/850/478" # imagem padrão para posts sem "img"
+image: "https://picsum.photos/850/478" # imagem padrão para posts sem "image"
 github_repo: "geanramoscom/geanramoscom.github.io"
 twitter_username: "geanramos" # sem o @; gera twitter:site e twitter:creator
 

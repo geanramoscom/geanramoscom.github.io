@@ -202,7 +202,7 @@ a.card:hover, .post-card:hover, .featured:hover { border-color: var(--accent); b
 .hero-quote i { color: var(--accent); font-size: 1.25rem; display: block; margin-bottom: .75rem; }
 
 /* Imagens da página inicial sempre em 16:9 */
-.featured-media { background: var(--surface-2); aspect-ratio: 16 / 9; align-self: center; overflow: hidden; }
+.featured-media {background: var(--surface-2);/* aspect-ratio: 16 / 9; *//* align-self: center; */overflow: hidden;}
 .featured-media img { width: 100%; height: 100%; object-fit: cover; }
 .featured-title { font-family: var(--font-serif); font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; font-weight: 700; color: var(--text-strong); }
 .featured:hover .featured-title, .post-card:hover .post-card-title { color: var(--accent); }
