@@ -4,7 +4,7 @@ title: "ChatGPT agora toma o mouse do Mac. E aí?"
 description: "O Skydive deixa o ChatGPT ver a tela do Mac e clicar, digitar e navegar por voz ou texto. Entenda a novidade, os limites e o que muda."
 date: 2026-12-15 12:37:34 -03:00
 tags: [OpenAI, ChatGPT, Skydive, inteligência artificial, tecnologia]
-image: "/assets/images/2026-12-15-skydive-chatgpt-mac.svg"
+image: "https://iweaver-sv-1402138190.cos.na-siliconvalley.myqcloud.com/docx/2026/12/15/bcb508c7-c7da-425e-aedf-d0154f3c5707/skydive-cover.webp"
 ---
 
 Amiga, imagina pedir ajuda ao ChatGPT e, em vez de receber instruções, ver o cursor abrir o aplicativo e começar o serviço na sua frente. Foi essa a novidade que a OpenAI começou a liberar ontem, **14 de dezembro de 2026**: o **Skydive**, modo do ChatGPT que observa a tela do Mac e age nos aplicativos por voz ou texto.
@@ -12,7 +12,7 @@ Amiga, imagina pedir ajuda ao ChatGPT e, em vez de receber instruções, ver o c
 Não é o computador criando pernas e fugindo com seus arquivos. Mas a IA deixa um pouco o papel de “me explica como faz” e começa a agir como “deixa que eu clico”. E aí vem o encanto, junto com aquele friozinho na barriga.
 
 <figure>
-  <img src="/assets/images/2026-12-15-skydive-chatgpt-mac.svg" alt="Ilustração original de uma pessoa dando instruções por voz a uma IA que movimenta o cursor de um Mac" loading="lazy">
+  <img src="https://iweaver-sv-1402138190.cos.na-siliconvalley.myqcloud.com/docx/2026/12/15/bcb508c7-c7da-425e-aedf-d0154f3c5707/skydive-cover.webp" alt="Ilustração original de uma pessoa dando instruções por voz a uma IA que movimenta o cursor de um Mac" loading="lazy">
   <figcaption>Com o Skydive, a pessoa dá instruções e acompanha a IA trabalhando na tela do Mac. Ilustração original, criada para este post.</figcaption>
 </figure>
 
