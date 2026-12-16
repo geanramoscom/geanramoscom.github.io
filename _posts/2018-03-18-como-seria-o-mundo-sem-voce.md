@@ -2,10 +2,11 @@
 title: "E se você nunca tivesse nascido? A resposta vai te arrepiar"
 date: 2018-03-18T12:13:35+05:30
 description: "Um clássico de Natal mostra o que o mundo perderia sem você. Prepare o lenço: essa história muda o jeito de enxergar a própria vida."
+img: "https://geanramos.com/img/its-a-wonderful-life-1946.jpg"
 tags: [memories]
 ---
 
-![Imagem: It’s a Wonderful Life, 1946](https://images.weserv.nl/?url=arquivo.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTqDeVxiG7uX_RlPTJb_9bTBNXlNSf08_flUs9Ol3f7vmGj1LRNpsUrx2etZY8mYxDLinf11hSP6YIytahurhB_WJ652LMt1dcIVviid1W8R95e7Os1L3oEcO5ayfVe_fBw365xhnU8c6v/s1600/photo_08a.jpg&w=800&h=510&output=jpeg&q=80&t=square)
+![Imagem: It’s a Wonderful Life, 1946](https://geanramos.com/img/its-a-wonderful-life-1946.jpg)
 
 _(Imagem: It’s a Wonderful Life, 1946 - Reprodução)_
 
